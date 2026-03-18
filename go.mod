@@ -1,6 +1,6 @@
 module github.com/NVIDIA/k8s-device-plugin
 
-go 1.14
+go 1.24.0
 
 replace (
 	k8s.io/api => k8s.io/api v0.18.2
@@ -29,7 +29,15 @@ replace (
 require (
 	github.com/NVIDIA/gpu-monitoring-tools v0.0.0-20200615193909-2bf4f2bae622
 	github.com/fsnotify/fsnotify v1.4.9
-	golang.org/x/net v0.0.0-20200421231249-e086a090c8fd
-	google.golang.org/grpc v1.29.0
+	golang.org/x/net v0.48.0
+	google.golang.org/grpc v1.79.3
 	k8s.io/kubelet v0.0.0
+)
+
+require (
+	github.com/gogo/protobuf v1.3.2 // indirect
+	golang.org/x/sys v0.39.0 // indirect
+	golang.org/x/text v0.32.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20251202230838-ff82c1b0f217 // indirect
+	google.golang.org/protobuf v1.36.10 // indirect
 )
